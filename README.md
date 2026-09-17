@@ -1,7 +1,7 @@
-## Hi, I'm Hicham Imlal👋
+## Hi, I'm Hicham Imlal
 
-🎓 Engineering Student in IT Security & Digital Trust  
-🔐 Cybersecurity Enthusiast  
+Engineering Student in IT Security & Digital Trust  
+Cybersecurity Enthusiast  
 
 ---
 
@@ -13,17 +13,17 @@ I am an engineering student with a strong passion for cybersecurity and digital 
 
 ## Areas of Interest
 
-- 🛡️ Cybersecurity and Information Security
-- 🔍 Log Analysis, Threat Detection, and Incident Investigation
-- 🧠 Machine Learning for anomaly and attack detection
-- ☁️ Cloud Security and Secure Architectures
-- 📚 Continuous learning through labs, CTFs, and personal projects
+- Cybersecurity and Information Security
+- Log Analysis, Threat Detection, and Incident Investigation
+- Machine Learning for anomaly and attack detection
+- Cloud Security and Secure Architectures
+- Continuous learning through labs, CTFs, and personal projects
 
 ---
 
 ## Get in Touch
 
-- 📧 Email: hisham.imlal@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/hicham-imlal-56aabb259/
+- Email: hisham.imlal@gmail.com
+- LinkedIn: https://www.linkedin.com/in/hicham-imlal-56aabb259/
 
 > *"Security is not a product, but a process."* – Bruce Schneier
