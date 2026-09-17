@@ -17,6 +17,7 @@ I am an engineering student with a strong passion for cybersecurity and digital 
 - Log Analysis, Threat Detection, and Incident Investigation
 - Machine Learning for anomaly and attack detection
 - Cloud Security and Secure Architectures
+- Secure CI/CD Pipelines and Security Automation
 - Continuous learning through labs, CTFs, and personal projects
 
 ---
